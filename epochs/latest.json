@@ -1,31 +1,31 @@
 {
-  "epoch_id": "main-41272368975",
-  "timestamp": "2026-11-01T04:18:37.821934Z",
-  "cis": 2.9263043243435494,
+  "epoch_id": "main-46664119649",
+  "timestamp": "2026-12-01T14:12:37.158767Z",
+  "cis": 3.138495502331893,
   "models": [
     {
       "name": "gpt-4",
       "tier": "A",
       "intelligence_score": NaN,
-      "adoption_score": 0.0019522364437224268,
+      "adoption_score": 0.001947907390917186,
       "momentum_score": NaN,
-      "model_score": 0.000585670933116728
+      "model_score": 0.0005843722172751558
     },
     {
       "name": "gpt-4-turbo",
       "tier": "A",
       "intelligence_score": NaN,
-      "adoption_score": 0.0019522364437224268,
+      "adoption_score": 0.001947907390917186,
       "momentum_score": NaN,
-      "model_score": 0.000585670933116728
+      "model_score": 0.0005843722172751558
     },
     {
       "name": "gpt-3.5-turbo",
       "tier": "B",
       "intelligence_score": NaN,
-      "adoption_score": 0.004427393363441932,
+      "adoption_score": 0.004417575690115761,
       "momentum_score": NaN,
-      "model_score": 0.0013282180090325795
+      "model_score": 0.0013252727070347285
     },
     {
       "name": "claude-3-opus",
@@ -55,129 +55,129 @@
       "name": "llama-3-70b",
       "tier": "A",
       "intelligence_score": NaN,
-      "adoption_score": 7.690781873474739,
+      "adoption_score": 27.815390330369326,
       "momentum_score": NaN,
-      "model_score": 2.3072345620424217
+      "model_score": 8.344617099110797
     },
     {
       "name": "llama-3-8b",
       "tier": "B",
       "intelligence_score": NaN,
-      "adoption_score": 8.564116951503967,
+      "adoption_score": 7.923626581191141,
       "momentum_score": NaN,
-      "model_score": 2.56923508545119
+      "model_score": 2.3770879743573423
     },
     {
       "name": "llama-2-70b",
       "tier": "C",
       "intelligence_score": NaN,
-      "adoption_score": 11.929984914081796,
+      "adoption_score": 29.575656438638916,
       "momentum_score": NaN,
-      "model_score": 3.5789954742245387
+      "model_score": 8.872696931591674
     },
     {
       "name": "mistral-7b",
       "tier": "C",
       "intelligence_score": NaN,
-      "adoption_score": 40.35264555137061,
+      "adoption_score": 41.992570124666074,
       "momentum_score": NaN,
-      "model_score": 12.105793665411182
+      "model_score": 12.597771037399822
     },
     {
       "name": "mixtral-8x7b",
       "tier": "B",
       "intelligence_score": NaN,
-      "adoption_score": 28.317457789953178,
+      "adoption_score": 9.04178884773036,
       "momentum_score": NaN,
-      "model_score": 8.495237336985953
+      "model_score": 2.712536654319108
     },
     {
       "name": "mistral-large",
       "tier": "A",
       "intelligence_score": NaN,
-      "adoption_score": 2.289648255649241,
+      "adoption_score": 2.0714646501991996,
       "momentum_score": NaN,
-      "model_score": 0.6868944766947723
+      "model_score": 0.6214393950597599
     },
     {
       "name": "codestral-22b",
       "tier": "A",
       "intelligence_score": NaN,
-      "adoption_score": 0.1055541016423098,
+      "adoption_score": 0.08971339506825993,
       "momentum_score": NaN,
-      "model_score": 0.03166623049269294
+      "model_score": 0.026914018520477978
     },
     {
       "name": "kimi-k2",
       "tier": "A",
       "intelligence_score": NaN,
-      "adoption_score": 2.0322781379150467,
+      "adoption_score": 2.030484750667854,
       "momentum_score": NaN,
-      "model_score": 0.609683441374514
+      "model_score": 0.6091454252003562
     },
     {
       "name": "kimi-dev-72b",
       "tier": "A",
       "intelligence_score": NaN,
-      "adoption_score": 0.31697237056991223,
+      "adoption_score": 0.3509519663189381,
       "momentum_score": NaN,
-      "model_score": 0.09509171117097366
+      "model_score": 0.10528558989568143
     },
     {
       "name": "kimi-k2-thinking",
       "tier": "A",
       "intelligence_score": NaN,
-      "adoption_score": 0.0019522364437224268,
+      "adoption_score": 0.001947907390917186,
       "momentum_score": NaN,
-      "model_score": 0.000585670933116728
+      "model_score": 0.0005843722172751558
     },
     {
       "name": "minimax-01",
       "tier": "A",
       "intelligence_score": NaN,
-      "adoption_score": 0.6393922966841613,
+      "adoption_score": 0.6385657836153161,
       "momentum_score": NaN,
-      "model_score": 0.1918176890052484
+      "model_score": 0.19156973508459482
     },
     {
       "name": "minimax-m1",
       "tier": "B",
       "intelligence_score": NaN,
-      "adoption_score": 1.1770539325833083,
+      "adoption_score": 1.6535020509207103,
       "momentum_score": NaN,
-      "model_score": 0.3531161797749925
+      "model_score": 0.4960506152762131
     },
     {
       "name": "minimax-m2",
       "tier": "B",
       "intelligence_score": NaN,
-      "adoption_score": 2.717921695070979,
+      "adoption_score": 2.818470268798571,
       "momentum_score": NaN,
-      "model_score": 0.8153765085212937
+      "model_score": 0.8455410806395712
     },
     {
       "name": "minimax-m2.1",
       "tier": "A",
       "intelligence_score": NaN,
-      "adoption_score": 0.4100627000526497,
+      "adoption_score": 0.4017229709253223,
       "momentum_score": NaN,
-      "model_score": 0.12301881001579491
+      "model_score": 0.12051689127759668
     },
     {
       "name": "glm-4.5v",
       "tier": "A",
       "intelligence_score": NaN,
-      "adoption_score": 0.965948503083904,
+      "adoption_score": 0.847901339443536,
       "momentum_score": NaN,
-      "model_score": 0.2897845509251712
+      "model_score": 0.25437040183306076
     },
     {
       "name": "glm-4.1v-9b",
       "tier": "B",
       "intelligence_score": NaN,
-      "adoption_score": 1.9631110766021753,
+      "adoption_score": 1.2393779724686704,
       "momentum_score": NaN,
-      "model_score": 0.5889333229806526
+      "model_score": 0.37181339174060113
     },
     {
       "name": "glm-4.5-air",
@@ -191,57 +191,57 @@
       "name": "gemini-1.5-pro",
       "tier": "A",
       "intelligence_score": NaN,
-      "adoption_score": 0.011085914091138068,
+      "adoption_score": 0.011235251558325911,
       "momentum_score": NaN,
-      "model_score": 0.0033257742273414205
+      "model_score": 0.0033705754674977734
     },
     {
       "name": "gemini-1.5-flash",
       "tier": "B",
       "intelligence_score": NaN,
-      "adoption_score": 0.011085914091138068,
+      "adoption_score": 0.011235251558325911,
       "momentum_score": NaN,
-      "model_score": 0.0033257742273414205
+      "model_score": 0.0033705754674977734
     },
     {
       "name": "qwen-1.5-72b",
       "tier": "B",
       "intelligence_score": NaN,
-      "adoption_score": 5.309186154155994,
+      "adoption_score": 5.336778762464432,
       "momentum_score": NaN,
-      "model_score": 1.5927558462467981
+      "model_score": 1.6010336287393294
     },
     {
       "name": "qwen-2.5-72b",
       "tier": "A",
       "intelligence_score": NaN,
-      "adoption_score": 9.504812477025743,
+      "adoption_score": 9.087573830486587,
       "momentum_score": NaN,
-      "model_score": 2.8514437431077226
+      "model_score": 2.726272149145976
     },
     {
       "name": "deepseek-v3",
       "tier": "A",
       "intelligence_score": NaN,
-      "adoption_score": 59.01518803689573,
+      "adoption_score": 40.82591963363266,
       "momentum_score": NaN,
-      "model_score": 17.70455641106872
+      "model_score": 12.247775890089796
     },
     {
       "name": "deepseek-r1",
       "tier": "A",
       "intelligence_score": NaN,
-      "adoption_score": 57.25397027371402,
+      "adoption_score": 51.063432087056086,
       "momentum_score": NaN,
-      "model_score": 17.176191082114205
+      "model_score": 15.319029626116825
     },
     {
       "name": "yi-34b",
       "tier": "B",
       "intelligence_score": NaN,
-      "adoption_score": 1.6705639099219758,
+      "adoption_score": 1.7232063877017307,
       "momentum_score": NaN,
-      "model_score": 0.5011691729765927
+      "model_score": 0.5169619163105192
     }
   ],
   "engine_version": "1.0.0"
