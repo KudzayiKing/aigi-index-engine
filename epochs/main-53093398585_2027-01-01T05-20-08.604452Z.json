@@ -1,0 +1,248 @@
+{
+  "epoch_id": "main-53093398585",
+  "timestamp": "2027-01-01T05:20:08.604452Z",
+  "cis": 2.528242170893401,
+  "models": [
+    {
+      "name": "gpt-4",
+      "tier": "A",
+      "intelligence_score": NaN,
+      "adoption_score": 20.001945366467094,
+      "momentum_score": NaN,
+      "model_score": 6.000583609940128
+    },
+    {
+      "name": "gpt-4-turbo",
+      "tier": "A",
+      "intelligence_score": NaN,
+      "adoption_score": 0.0019453664670929104,
+      "momentum_score": NaN,
+      "model_score": 0.0005836099401278731
+    },
+    {
+      "name": "gpt-3.5-turbo",
+      "tier": "B",
+      "intelligence_score": NaN,
+      "adoption_score": 0.004411813237871422,
+      "momentum_score": NaN,
+      "model_score": 0.0013235439713614266
+    },
+    {
+      "name": "claude-3-opus",
+      "tier": "A",
+      "intelligence_score": NaN,
+      "adoption_score": NaN,
+      "momentum_score": NaN,
+      "model_score": 0.0
+    },
+    {
+      "name": "claude-3-sonnet",
+      "tier": "B",
+      "intelligence_score": NaN,
+      "adoption_score": NaN,
+      "momentum_score": NaN,
+      "model_score": 0.0
+    },
+    {
+      "name": "claude-3-haiku",
+      "tier": "B",
+      "intelligence_score": NaN,
+      "adoption_score": NaN,
+      "momentum_score": NaN,
+      "model_score": 0.0
+    },
+    {
+      "name": "llama-3-70b",
+      "tier": "A",
+      "intelligence_score": NaN,
+      "adoption_score": 22.223414057208924,
+      "momentum_score": NaN,
+      "model_score": 6.667024217162677
+    },
+    {
+      "name": "llama-3-8b",
+      "tier": "B",
+      "intelligence_score": NaN,
+      "adoption_score": 6.696339199367257,
+      "momentum_score": NaN,
+      "model_score": 2.008901759810177
+    },
+    {
+      "name": "llama-2-70b",
+      "tier": "C",
+      "intelligence_score": NaN,
+      "adoption_score": 11.490834549415471,
+      "momentum_score": NaN,
+      "model_score": 3.447250364824641
+    },
+    {
+      "name": "mistral-7b",
+      "tier": "C",
+      "intelligence_score": NaN,
+      "adoption_score": 26.47699253308155,
+      "momentum_score": NaN,
+      "model_score": 7.9430977599244645
+    },
+    {
+      "name": "mixtral-8x7b",
+      "tier": "B",
+      "intelligence_score": NaN,
+      "adoption_score": 6.720125414237975,
+      "momentum_score": NaN,
+      "model_score": 2.016037624271392
+    },
+    {
+      "name": "mistral-large",
+      "tier": "A",
+      "intelligence_score": NaN,
+      "adoption_score": 2.0527551729033866,
+      "momentum_score": NaN,
+      "model_score": 0.615826551871016
+    },
+    {
+      "name": "codestral-22b",
+      "tier": "A",
+      "intelligence_score": NaN,
+      "adoption_score": 0.07540116471276354,
+      "momentum_score": NaN,
+      "model_score": 0.02262034941382906
+    },
+    {
+      "name": "kimi-k2",
+      "tier": "A",
+      "intelligence_score": NaN,
+      "adoption_score": 2.026516039720215,
+      "momentum_score": NaN,
+      "model_score": 0.6079548119160645
+    },
+    {
+      "name": "kimi-dev-72b",
+      "tier": "A",
+      "intelligence_score": NaN,
+      "adoption_score": 0.33054308973302016,
+      "momentum_score": NaN,
+      "model_score": 0.09916292691990604
+    },
+    {
+      "name": "kimi-k2-thinking",
+      "tier": "A",
+      "intelligence_score": NaN,
+      "adoption_score": 0.0019453664670929104,
+      "momentum_score": NaN,
+      "model_score": 0.0005836099401278731
+    },
+    {
+      "name": "minimax-01",
+      "tier": "A",
+      "intelligence_score": NaN,
+      "adoption_score": 0.6380802012064747,
+      "momentum_score": NaN,
+      "model_score": 0.1914240603619424
+    },
+    {
+      "name": "minimax-m1",
+      "tier": "B",
+      "intelligence_score": NaN,
+      "adoption_score": 1.6890869264920207,
+      "momentum_score": NaN,
+      "model_score": 0.5067260779476062
+    },
+    {
+      "name": "minimax-m2",
+      "tier": "B",
+      "intelligence_score": NaN,
+      "adoption_score": 2.071696382942587,
+      "momentum_score": NaN,
+      "model_score": 0.6215089148827762
+    },
+    {
+      "name": "minimax-m2.1",
+      "tier": "A",
+      "intelligence_score": NaN,
+      "adoption_score": 0.33128660264622817,
+      "momentum_score": NaN,
+      "model_score": 0.09938598079386844
+    },
+    {
+      "name": "glm-4.5v",
+      "tier": "A",
+      "intelligence_score": NaN,
+      "adoption_score": 0.7196052980725888,
+      "momentum_score": NaN,
+      "model_score": 0.21588158942177663
+    },
+    {
+      "name": "glm-4.1v-9b",
+      "tier": "B",
+      "intelligence_score": NaN,
+      "adoption_score": 1.0170865976391819,
+      "momentum_score": NaN,
+      "model_score": 0.30512597929175456
+    },
+    {
+      "name": "glm-4.5-air",
+      "tier": "B",
+      "intelligence_score": NaN,
+      "adoption_score": NaN,
+      "momentum_score": NaN,
+      "model_score": 0.0
+    },
+    {
+      "name": "gemini-1.5-pro",
+      "tier": "A",
+      "intelligence_score": NaN,
+      "adoption_score": 2.9699994271550585,
+      "momentum_score": NaN,
+      "model_score": 0.8909998281465176
+    },
+    {
+      "name": "gemini-1.5-flash",
+      "tier": "B",
+      "intelligence_score": NaN,
+      "adoption_score": 0.011220595872696608,
+      "momentum_score": NaN,
+      "model_score": 0.0033661787618089823
+    },
+    {
+      "name": "qwen-1.5-72b",
+      "tier": "B",
+      "intelligence_score": NaN,
+      "adoption_score": 5.246811022674549,
+      "momentum_score": NaN,
+      "model_score": 1.5740433068023645
+    },
+    {
+      "name": "qwen-2.5-72b",
+      "tier": "A",
+      "intelligence_score": NaN,
+      "adoption_score": 7.59928739964041,
+      "momentum_score": NaN,
+      "model_score": 2.279786219892123
+    },
+    {
+      "name": "deepseek-v3",
+      "tier": "A",
+      "intelligence_score": NaN,
+      "adoption_score": 38.882224506922526,
+      "momentum_score": NaN,
+      "model_score": 11.664667352076757
+    },
+    {
+      "name": "deepseek-r1",
+      "tier": "A",
+      "intelligence_score": NaN,
+      "adoption_score": 57.21246354609042,
+      "momentum_score": NaN,
+      "model_score": 17.163739063827126
+    },
+    {
+      "name": "yi-34b",
+      "tier": "B",
+      "intelligence_score": NaN,
+      "adoption_score": 1.7099727174179327,
+      "momentum_score": NaN,
+      "model_score": 0.5129918152253797
+    }
+  ],
+  "engine_version": "1.0.0"
+}
